@@ -1,0 +1,11 @@
+{
+  "appId": "com.pledge360.admin",
+  "appName": "Pledge360 Admin",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://pledge360.harixtechsolutions.com",
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}
